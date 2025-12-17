@@ -14,7 +14,7 @@ export default function App() {
 
   return (
     <div>
-      <div className="min-h-screen mx-130 border relative">
+      <div className="min-h-screen md:mx-100 border relative">
         <div>
           <h1 className="absolute text-2xl font-bold bg-rose-600 p-3 w-full text-center uppercase">Budget Tracker</h1>
         </div>
